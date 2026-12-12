@@ -62,20 +62,33 @@ namespace BiliBili.UWP.Modules.Home
                     LogHelper.WriteLog("读取首页TAB失败：" + result.message, LogType.ERROR);
                     return;
                 }
-                var model = await result.GetData<JObject>();
-                if (model == null)
+                // 不走 GetData<JObject>()：它内部吞掉反序列化异常返回 null，
+                // 调用方再解引用就是一个无法定位的空引用。
+                var json = result.GetJObject();
+                if (json == null)
                 {
                     var body = result.results ?? "";
                     LogHelper.WriteLog("读取首页TAB失败：响应无法解析 " +
                         body.Substring(0, Math.Min(300, body.Length)), LogType.ERROR);
                     return;
                 }
-                if (model.code != 0)
+                var code = -1;
+                var codeToken = json["code"];
+                if (codeToken != null && codeToken.Type == JTokenType.Integer)
                 {
-                    Utils.ShowMessageToast("读取主页TAB失败:" + model.message);
+                    code = codeToken.Value<int>();
+                }
+                else if (codeToken != null)
+                {
+                    int.TryParse(codeToken.ToString(), out code);
+                }
+                if (code != 0)
+                {
+                    var message = json["message"];
+                    Utils.ShowMessageToast("读取主页TAB失败:" + (message == null ? code.ToString() : message.ToString()));
                     return;
                 }
-                var data = model.data as JObject;
+                var data = json["data"] as JObject;
                 var tabToken = data == null ? null : data["tab"];
                 if (tabToken == null || tabToken.Type == JTokenType.Null)
                 {
@@ -99,8 +112,6 @@ namespace BiliBili.UWP.Modules.Home
                 Utils.ShowMessageToast(result.message);
             }
         }
-
-  
     }
     
     public class HomeTabItem

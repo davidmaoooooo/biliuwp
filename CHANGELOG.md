@@ -1,5 +1,10 @@
 # 更新日志
 
+## 3.17.4 (2026-12-12)
+- 首页 TAB 改为直接解析响应（`GetJObject`），HTTP 失败、响应无法解析、缺少 `data.tab` 分别兜底并写日志，不再把空引用弹成「Object reference not set」
+- 动态页同样改用 `JObject.Parse` 解析响应
+- 安装包恢复 .NET Native 编译：上一版关闭后依赖 `Microsoft.NET.CoreFramework.Debug.2.2`，普通机器没有这个框架，会报「无法安装包相关项」
+
 ## 3.17.3 (2026-12-12)
 - 修复启动时首页 TAB 读取失败直接弹「Object reference not set」的问题：`HomeVM.GetTab` 对 HTTP 失败、响应无法解析、缺少 `data.tab` 分别兜底并写日志，内置的推荐/热门两个 tab 不再受影响
 - 侧载包关闭 .NET Native 编译（IL 直出），避免反射/JSON 反序列化在 .NET Native 下静默失败

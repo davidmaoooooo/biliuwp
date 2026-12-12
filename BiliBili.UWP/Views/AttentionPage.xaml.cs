@@ -167,7 +167,12 @@ namespace BiliBili.UWP.Views
                     Utils.ShowMessageToast("动态加载失败：" + result.message, 3000);
                     return;
                 }
-                var json = JsonConvert.DeserializeObject<JObject>(result.results);
+                if (string.IsNullOrEmpty(result.results))
+                {
+                    Utils.ShowMessageToast("动态加载失败：响应为空", 3000);
+                    return;
+                }
+                var json = JObject.Parse(result.results);
                 var code = json["code"] == null ? -1 : json["code"].Value<int>();
                 if (code != 0)
                 {
