@@ -247,6 +247,44 @@ namespace BiliBili.UWP.Views
             }
         }
 
+        private async void User_Login_Click(object sender, RoutedEventArgs e)
+        {
+            LoginDialog loginDialog = new LoginDialog();
+            await loginDialog.ShowAsync();
+            //MessageCenter.SendNavigateTo(NavigateMode.Info, typeof(LoginPage));
+        }
+
+        private void b_btn_Refresh_Click(object sender, RoutedEventArgs e)
+        {
+            if (pivot.SelectedIndex == 0)
+            {
+                ls_video.ClearData();
+                GetDynamicVideos();
+            }
+            if (pivot.SelectedIndex == 1)
+            {
+                ls_dynamic.ClearData();
+                GetDynamic();
+            }
+            if (pivot.SelectedIndex == 2)
+            {
+                ls_hot.ClearData();
+                GetHot();
+            }
+        }
+
+        private void pivot_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (pivot.SelectedIndex == 1 && ls_dynamic.Count() == 0)
+            {
+                GetDynamic();
+            }
+            if (pivot.SelectedIndex == 2 & ls_hot.Count() == 0)
+            {
+                GetHot();
+            }
+        }
+
         int _pageHot = 1;
         bool _loadHot = false;
         private async void GetHot()
