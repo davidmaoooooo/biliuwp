@@ -55,27 +55,47 @@ namespace BiliBili.UWP.Modules.Home
         {
             try
             {
-                var result =await homeAPI.Tab().Request();
+                var result = await homeAPI.Tab().Request();
+                if (!result.status)
+                {
+                    // 读不到远端 TAB 不是致命错误：内置的推荐/热门两个 tab 仍然可用
+                    LogHelper.WriteLog("读取首页TAB失败：" + result.message, LogType.ERROR);
+                    return;
+                }
                 var model = await result.GetData<JObject>();
-                if (model.code == 0)
+                if (model == null)
                 {
-                    var tabs = JsonConvert.DeserializeObject<ObservableCollection<HomeTabItem>>(model.data["tab"].ToString());
-                    foreach (var item in tabs.Where(x=>x.tab_id.ToInt32()!=0))
-                    {
-                        item.item = new TopicVM();
-                        Tabs.Add(item);
-                    }
+                    var body = result.results ?? "";
+                    LogHelper.WriteLog("读取首页TAB失败：响应无法解析 " +
+                        body.Substring(0, Math.Min(300, body.Length)), LogType.ERROR);
+                    return;
                 }
-                else
+                if (model.code != 0)
                 {
-                    Utils.ShowMessageToast("读取主页TAB失败:"+model.message);
-                    
+                    Utils.ShowMessageToast("读取主页TAB失败:" + model.message);
+                    return;
                 }
-
+                var data = model.data as JObject;
+                var tabToken = data == null ? null : data["tab"];
+                if (tabToken == null || tabToken.Type == JTokenType.Null)
+                {
+                    LogHelper.WriteLog("读取首页TAB失败：响应缺少 data.tab", LogType.ERROR);
+                    return;
+                }
+                var tabs = JsonConvert.DeserializeObject<ObservableCollection<HomeTabItem>>(tabToken.ToString());
+                if (tabs == null)
+                {
+                    return;
+                }
+                foreach (var item in tabs.Where(x => x.tab_id.ToInt32() != 0))
+                {
+                    item.item = new TopicVM();
+                    Tabs.Add(item);
+                }
             }
             catch (Exception ex)
             {
-               var result= HandleError(ex);
+                var result = HandleError(ex);
                 Utils.ShowMessageToast(result.message);
             }
         }

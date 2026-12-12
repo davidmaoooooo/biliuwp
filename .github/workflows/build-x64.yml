@@ -84,6 +84,7 @@ jobs:
           msbuild BiliBili.UWP/BiliBili.UWP.csproj `
             /p:Configuration=Release /p:Platform=x64 `
             /p:AppxBundle=Never /p:BuildAppxUploadPackageForUap=false `
+            /p:UseDotNetNativeToolchain=false `
             /p:AppxPackageSigningEnabled=true `
             /p:PackageCertificateKeyFile=appx.pfx `
             /p:PackageCertificateThumbprint= `
