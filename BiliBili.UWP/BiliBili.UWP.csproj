@@ -499,6 +499,7 @@
     <Compile Include="Modules\PlaylistCloudHistory.cs" />
     <Compile Include="Modules\PlaylistCloudHistorySelector.cs" />
     <Compile Include="Modules\PlaylistPagination.cs" />
+    <Compile Include="Modules\PolymerDynamicFeed.cs" />
     <Compile Include="Modules\PlaylistParameterParser.cs" />
     <Compile Include="Modules\PlaylistPlayerItemFactory.cs" />
     <Compile Include="Modules\Playback\PlaybackRequestGate.cs" />

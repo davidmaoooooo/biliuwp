@@ -37,6 +37,7 @@
              Link="Production\ArticleParameterParser.cs" />
     <Compile Include="..\..\BiliBili.UWP\Modules\BiliJumpAiParser.cs"
              Link="Production\BiliJumpAiParser.cs" />
+    <Compile Include="..\..\BiliBili.UWP\Modules\PolymerDynamicFeed.cs" Link="Production\PolymerDynamicFeed.cs" />
     <Compile Include="..\..\BiliBili.UWP\Modules\PlaylistParameterParser.cs"
              Link="Production\PlaylistParameterParser.cs" />
     <Compile Include="..\..\BiliBili.UWP\Modules\PlaylistPagination.cs"

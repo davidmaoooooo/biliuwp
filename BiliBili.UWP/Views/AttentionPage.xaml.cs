@@ -72,7 +72,6 @@ namespace BiliBili.UWP.Views
                     DT_noLogin.Visibility = Visibility.Collapsed;
                     if (ls_video.Count() == 0)
                     {
-                        _page = 1;
                         GetDynamicVideos();
                     }
 
@@ -94,46 +93,133 @@ namespace BiliBili.UWP.Views
                 GetDynamicVideos();
             }
         }
-        int _page = 1;
+        // 关注动态（综合/视频）改走 web 聚合流 x/polymer/web-dynamic/v1/feed/all：
+        // 旧的 dynamic_svr/v1/dynamic_svr/dynamic_history 已经下线（HTTP 404），
+        // dynamic_new 只能取第一页，所以翻页必须换成聚合流的 data.offset。
+        // 聚合流的 items 由 PolymerDynamicFeed 还原成旧 cards 结构，渲染层不用改。
+        readonly Api.User.DynamicAPI _feedApi = new Api.User.DynamicAPI();
+        string _videoOffset = null;
+        bool _videoHasMore = true;
+        readonly HashSet<long> _videoSeen = new HashSet<long>();
+        string _dynamicOffset = null;
+        bool _dynamicHasMore = true;
+        readonly HashSet<long> _dynamicSeen = new HashSet<long>();
         bool _Loading = false;
+        bool _loadDynamic = false;
+
         private async void GetDynamicVideos()
         {
+            await LoadAttentionFeed(true, false);
+        }
+
+        private async void GetDynamic()
+        {
+            await LoadAttentionFeed(false, false);
+        }
+
+        private async Task LoadAttentionFeed(bool video, bool loadMore)
+        {
+            if (video ? _Loading : _loadDynamic)
+            {
+                return;
+            }
+            var offset = video ? _videoOffset : _dynamicOffset;
+            var hasMore = video ? _videoHasMore : _dynamicHasMore;
+            if (loadMore && (!hasMore || string.IsNullOrEmpty(offset)))
+            {
+                return;
+            }
+            if (!loadMore)
+            {
+                offset = null;
+                if (video)
+                {
+                    _videoOffset = null;
+                    _videoHasMore = true;
+                    _videoSeen.Clear();
+                    ls_video.ClearData();
+                    ls_video.ShowLoadMoreButton();
+                }
+                else
+                {
+                    _dynamicOffset = null;
+                    _dynamicHasMore = true;
+                    _dynamicSeen.Clear();
+                    ls_dynamic.ClearData();
+                    ls_dynamic.ShowLoadMoreButton();
+                }
+            }
             try
             {
-                _Loading = true;
+                if (video)
+                {
+                    _Loading = true;
+                }
+                else
+                {
+                    _loadDynamic = true;
+                }
                 pr_Load.Visibility = Visibility.Visible;
-                string url = $"https://api.vc.bilibili.com/dynamic_svr/v1/dynamic_svr/dynamic_new?access_key={ApiHelper.access_key}&appkey={ApiHelper.AndroidKey.Appkey}&build={ApiHelper.build}&mobi_app=android&platform=android&qn=32&rsp_type=2&src=bili&ts={ApiHelper.GetTimeSpan_2}&type_list=8%2C512%2C4099&uid={ApiHelper.GetUserId()}&update_num_dy_id=0";
-                if (ls_video.Count()!=0)
+                var type = video ? BiliBili.UWP.Modules.PolymerDynamicFeed.Video : BiliBili.UWP.Modules.PolymerDynamicFeed.All;
+                var result = await BiliBili.UWP.Api.ApiUtils.Request(_feedApi.AttentionFeed(type, offset));
+                if (!result.status)
                 {
-                    url = $"https://api.vc.bilibili.com/dynamic_svr/v1/dynamic_svr/dynamic_history?access_key={ApiHelper.access_key}&appkey={ApiHelper.AndroidKey.Appkey}&build={ApiHelper.build}&mobi_app=android&offset_dynamic_id={ls_video.GetLastDynamicId()}&page={_page}&platform=android&qn=32&rsp_type=2&src=bili&ts={ApiHelper.GetTimeSpan_2}&type_list=8%2C512%2C4099&uid={ApiHelper.GetUserId()}";
+                    Utils.ShowMessageToast("动态加载失败：" + result.message, 3000);
+                    return;
                 }
-                else
+                var json = JsonConvert.DeserializeObject<JObject>(result.results);
+                var code = json["code"] == null ? -1 : json["code"].Value<int>();
+                if (code != 0)
                 {
-                    _page = 0;
+                    Utils.ShowMessageToast(json["message"] == null ? "动态加载失败" : json["message"].ToString(), 3000);
+                    return;
                 }
-                url += "&sign=" + ApiHelper.GetSign(url);
-                string results = await WebClientClass.GetResultsUTF8Encode(new Uri(url));
-                results = results.Replace("default", "_default");
-                DynamicModel dynamicModel = JsonConvert.DeserializeObject<DynamicModel>(results);
-                if (dynamicModel.code == 0)
+                var page = BiliBili.UWP.Modules.PolymerDynamicFeed.ParsePage(json["data"] as JObject);
+                var seen = video ? _videoSeen : _dynamicSeen;
+                var models = new ObservableCollection<DynamicCardsModel>();
+                foreach (var card in page.Cards)
                 {
-                    ObservableCollection<DynamicCardsModel> cards = new ObservableCollection<DynamicCardsModel>();
-                    foreach (var item in dynamicModel.data.cards)
+                    var model = card.ToObject<DynamicCardsModel>();
+                    if (model == null || model.desc == null)
                     {
-                        if (item.desc.type != 32)
-                        {
-                            cards.Add(item);
-                        }
+                        continue;
                     }
-
-                    ls_video.LoadData(cards);
-                    _page++;
+                    // 聚合流翻页时会有重叠条目，按 dynamic_id 去重
+                    if (model.desc.dynamic_id != 0 && !seen.Add(model.desc.dynamic_id))
+                    {
+                        continue;
+                    }
+                    models.Add(model);
+                }
+                if (models.Count > 0)
+                {
+                    if (video)
+                    {
+                        ls_video.LoadData(models);
+                    }
+                    else
+                    {
+                        ls_dynamic.LoadData(models);
+                    }
+                }
+                if (video)
+                {
+                    _videoOffset = page.Offset;
+                    _videoHasMore = page.HasMore;
+                    if (!_videoHasMore)
+                    {
+                        ls_video.HideLoadMoreButton();
+                    }
                 }
                 else
                 {
-                    Utils.ShowMessageToast(dynamicModel.msg);
+                    _dynamicOffset = page.Offset;
+                    _dynamicHasMore = page.HasMore;
+                    if (!_dynamicHasMore)
+                    {
+                        ls_dynamic.HideLoadMoreButton();
+                    }
                 }
-
             }
             catch (Exception ex)
             {
@@ -143,110 +229,20 @@ namespace BiliBili.UWP.Views
                 }
                 else
                 {
-
-                    Utils.ShowMessageToast("动态加载错误", 3000);
+                    Utils.ShowMessageToast(video ? "视频动态加载错误" : "读取综合动态失败", 3000);
+                    Helper.LogHelper.WriteLog("关注动态加载失败", Helper.LogType.ERROR, ex);
                 }
             }
             finally
             {
-                _Loading = false;
-           
-                pr_Load.Visibility = Visibility.Collapsed;
-              
-            }
-        }
-
-
-        private async void User_Login_Click(object sender, RoutedEventArgs e)
-        {
-            LoginDialog loginDialog = new LoginDialog();
-            await loginDialog.ShowAsync();
-            //MessageCenter.SendNavigateTo(NavigateMode.Info, typeof(LoginPage));
-        }
-     
-       
-        private void b_btn_Refresh_Click(object sender, RoutedEventArgs e)
-        {
-            if (pivot.SelectedIndex == 0)
-            {
-                ls_video.ClearData();
-                GetDynamicVideos();
-            }
-            if (pivot.SelectedIndex == 1 )
-            {
-                ls_dynamic.ClearData();
-                GetDynamic();
-            }
-            if (pivot.SelectedIndex == 2 )
-            {
-                ls_hot.ClearData();
-                GetHot();
-            }
-        }
-
-      
-        private void pivot_SelectionChanged(object sender, SelectionChangedEventArgs e)
-        {
-
-            if (pivot.SelectedIndex == 1&&ls_dynamic.Count()==0)
-            {
-                GetDynamic();
-            }
-            if (pivot.SelectedIndex == 2 & ls_hot.Count() == 0)
-            {
-                GetHot();
-            }
-
-
-
-        }
-        bool _loadDynamic = false;
-        private async void GetDynamic()
-        {
-            try
-            {
-
-                pr_Load.Visibility = Visibility.Visible;
-                _loadDynamic = true;
-                var next = "";
-                var u = "dynamic_new";
-                if (ls_dynamic.Count() != 0)
+                if (video)
                 {
-                    u = "dynamic_history";
-                    next = "&offset_dynamic_id=" + ls_dynamic.GetLastDynamicId();
-                }
-
-                string url = string.Format("https://api.vc.bilibili.com/dynamic_svr/v1/dynamic_svr/{5}?access_key={0}&appkey={1}&build=5250000&mobi_app=android&platform=android&qn=32&rsp_type=2&src=bilih5&ts={2}&type=268435455&uid={3}{4}",
-                ApiHelper.access_key, ApiHelper.AndroidKey.Appkey, ApiHelper.GetTimeSpan_2, ApiHelper.GetUserId(), next, u);
-                url += "&sign=" + ApiHelper.GetSign(url);
-                string results = await WebClientClass.GetResultsUTF8Encode(new Uri(url));
-                results = results.Replace("default", "_default");
-                DynamicModel dynamicModel = JsonConvert.DeserializeObject<DynamicModel>(results);
-                if (dynamicModel.code == 0)
-                {
-                    ObservableCollection<DynamicCardsModel> cards = new ObservableCollection<DynamicCardsModel>();
-                    foreach (var item in dynamicModel.data.cards)
-                    {
-                        if (item.desc.type != 32)
-                        {
-                            cards.Add(item);
-                        }
-                    }
-
-                    ls_dynamic.LoadData(cards);
+                    _Loading = false;
                 }
                 else
                 {
-                    Utils.ShowMessageToast(dynamicModel.msg);
+                    _loadDynamic = false;
                 }
-            }
-            catch (Exception)
-            {
-                Utils.ShowMessageToast("读取综合动态失败");
-            }
-            finally
-            {
-                _loadDynamic = false;
                 pr_Load.Visibility = Visibility.Collapsed;
             }
         }
@@ -316,13 +312,13 @@ namespace BiliBili.UWP.Views
             GetDynamic();
         }
 
-        private void DynamicControls_LoadMore(object sender, string e)
+        private async void DynamicControls_LoadMore(object sender, string e)
         {
             if (_loadDynamic)
             {
                 return;
             }
-            GetDynamic();
+            await LoadAttentionFeed(false, true);
         }
 
         private void ls_hot_Refresh(object sender, EventArgs e)
@@ -340,18 +336,18 @@ namespace BiliBili.UWP.Views
             GetHot();
         }
 
-        private void ls_video_Refresh(object sender, EventArgs e)
+        private async void ls_video_Refresh(object sender, EventArgs e)
         {
-
+            await LoadAttentionFeed(true, false);
         }
 
-        private void ls_video_LoadMore(object sender, string e)
+        private async void ls_video_LoadMore(object sender, string e)
         {
             if (_Loading)
             {
                 return;
             }
-            GetDynamicVideos();
+            await LoadAttentionFeed(true, true);
         }
     }
 

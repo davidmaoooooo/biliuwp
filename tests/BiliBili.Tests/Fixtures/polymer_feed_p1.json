@@ -1,0 +1,1300 @@
+{
+ "code": 0,
+ "message": "0",
+ "data": {
+  "has_more": true,
+  "offset": "1280754141000368293",
+  "items": [
+   {
+    "type": "DYNAMIC_TYPE_FORWARD",
+    "id_str": "1280916593837080581",
+    "visible": true,
+    "basic": {
+     "rid_str": "1280916593837080581",
+     "comment_type": 17,
+     "comment_id_str": "1280916593837080581",
+     "like_icon": {
+      "id": "0",
+      "start_url": "",
+      "action_url": "",
+      "end_url": ""
+     },
+     "in_audit": false,
+     "is_only_fans": false,
+     "editable": false,
+     "open_app_extra": "",
+     "jump_url": "",
+     "aigc": false
+    },
+    "modules": {
+     "module_author": {
+      "mid": 39627524,
+      "name": "食贫道",
+      "face": "https://i2.hdslb.com/bfs/face/eef12b850c10b0d7a7929236abb08604955823c0.jpg",
+      "pub_ts": "1797075035",
+      "pub_time": "50分钟前",
+      "official_verify": {
+       "type": 0,
+       "desc": ""
+      }
+     },
+     "module_dynamic": {
+      "desc": {
+       "text": "这期真的是涨见识了[喜极而泣]",
+       "rich_text_nodes": [
+        {
+         "text": "这期真的是涨见识了",
+         "orig_text": "这期真的是涨见识了",
+         "type": "RICH_TEXT_NODE_TYPE_TEXT",
+         "jump_url": "",
+         "icon_url": "",
+         "icon_name": "",
+         "rid": "",
+         "emoji": null,
+         "goods": null,
+         "style": null,
+         "pics": [],
+         "video": null
+        },
+        {
+         "text": "[喜极而泣]",
+         "orig_text": "[喜极而泣]",
+         "type": "RICH_TEXT_NODE_TYPE_EMOJI",
+         "jump_url": "",
+         "icon_url": "",
+         "icon_name": "",
+         "rid": "",
+         "emoji": {
+          "type": "1",
+          "size": 1,
+          "text": "[喜极而泣]",
+          "icon_url": "https://i0.hdslb.com/bfs/emote/485a7e0c01c2d70707daae53bee4a9e2e31ef1ed.png",
+          "gif_url": "",
+          "webp_url": "",
+          "jump_url": "",
+          "jump_title": "",
+          "package_id": "1",
+          "id": "791"
+         },
+         "goods": null,
+         "style": null,
+         "pics": [],
+         "video": null
+        }
+       ],
+       "paragraphs": [],
+       "has_more": false
+      },
+      "major": {}
+     },
+     "module_stat": {
+      "forward": {
+       "status": false,
+       "count": 1,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "comment": {
+       "status": false,
+       "count": 40,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "like": {
+       "status": false,
+       "count": 1074,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "coin": null,
+      "favorite": null
+     }
+    },
+    "orig": {
+     "type": "DYNAMIC_TYPE_AV",
+     "id_str": "1280413979559067650",
+     "basic": {
+      "rid_str": "",
+      "comment_type": 0,
+      "comment_id_str": "",
+      "like_icon": null,
+      "in_audit": false,
+      "is_only_fans": false,
+      "editable": false,
+      "open_app_extra": "",
+      "jump_url": "",
+      "aigc": false
+     },
+     "modules": {
+      "module_author": {
+       "type": "AUTHOR_TYPE_NORMAL",
+       "avatar": {
+        "container_size": {
+         "width": 1.35,
+         "height": 1.35
+        },
+        "layers": [],
+        "fallback_layers": {
+         "group_id": "",
+         "layers": [
+          {
+           "layer_id": "",
+           "visible": true,
+           "general_spec": {
+            "pos_spec": {
+             "coordinate_pos": 2,
+             "axis_x": 0.675,
+             "axis_y": 0.675
+            },
+            "size_spec": {
+             "width": 1,
+             "height": 1
+            },
+            "render_spec": {
+             "opacity": 1
+            }
+           },
+           "layer_config": {
+            "tags": {
+             "AVATAR_LAYER": {
+              "config_type": 0
+             }
+            },
+            "is_critical": true,
+            "allow_over_paint": false,
+            "layer_mask": {
+             "general_spec": {
+              "pos_spec": {
+               "coordinate_pos": 2,
+               "axis_x": 0.675,
+               "axis_y": 0.675
+              },
+              "size_spec": {
+               "width": 1,
+               "height": 1
+              },
+              "render_spec": {
+               "opacity": 1
+              }
+             },
+             "mask_src": {
+              "src_type": 3,
+              "placeholder": 0,
+              "draw": {
+               "draw_type": 1,
+               "fill_mode": 1,
+               "color_config": {
+                "is_dark_mode_aware": false,
+                "day": {
+                 "argb": "#FF000000"
+                },
+                "night": null
+               },
+               "edge_weight": 0
+              }
+             }
+            }
+           },
+           "resource": {
+            "res_type": 3,
+            "res_image": {
+             "image_src": {
+              "src_type": 1,
+              "placeholder": 6,
+              "remote": {
+               "url": "https://i2.hdslb.com/bfs/face/eef12b850c10b0d7a7929236abb08604955823c0.jpg",
+               "bfs_style": "widget-layer-avatar"
+              }
+             }
+            }
+           }
+          },
+          {
+           "layer_id": "",
+           "visible": true,
+           "general_spec": {
+            "pos_spec": {
+             "coordinate_pos": 1,
+             "axis_x": 0.85,
+             "axis_y": 0.85
+            },
+            "size_spec": {
+             "width": 0.35,
+             "height": 0.35
+            },
+            "render_spec": {
+             "opacity": 1
+            }
+           },
+           "layer_config": {
+            "tags": {
+             "ICON_LAYER": {
+              "config_type": 0
+             }
+            },
+            "is_critical": false,
+            "allow_over_paint": false,
+            "layer_mask": null
+           },
+           "resource": {
+            "res_type": 5,
+            "res_native_draw": {
+             "draw_src": {
+              "src_type": 3,
+              "placeholder": 0,
+              "draw": {
+               "draw_type": 1,
+               "fill_mode": 1,
+               "color_config": {
+                "is_dark_mode_aware": true,
+                "day": {
+                 "argb": "#FFFFFFFF"
+                },
+                "night": {
+                 "argb": "#FF17181A"
+                }
+               },
+               "edge_weight": 0
+              }
+             }
+            }
+           }
+          },
+          {
+           "layer_id": "",
+           "visible": true,
+           "general_spec": {
+            "pos_spec": {
+             "coordinate_pos": 1,
+             "axis_x": 0.875,
+             "axis_y": 0.875
+            },
+            "size_spec": {
+             "width": 0.3,
+             "height": 0.3
+            },
+            "render_spec": {
+             "opacity": 1
+            }
+           },
+           "layer_config": {
+            "tags": {
+             "ICON_LAYER": {
+              "config_type": 0
+             }
+            },
+            "is_critical": false,
+            "allow_over_paint": false,
+            "layer_mask": null
+           },
+           "resource": {
+            "res_type": 3,
+            "res_image": {
+             "image_src": {
+              "src_type": 2,
+              "placeholder": 0,
+              "local": 3
+             }
+            }
+           }
+          }
+         ],
+         "group_mask": null,
+         "is_critical_group": true
+        },
+        "mid": "39627524"
+       },
+       "face": "https://i2.hdslb.com/bfs/face/eef12b850c10b0d7a7929236abb08604955823c0.jpg",
+       "face_nft": false,
+       "nft_info": null,
+       "name": "食贫道",
+       "name_render": null,
+       "label": "",
+       "mid": 39627524,
+       "jump_url": "//space.bilibili.com/39627524/dynamic",
+       "following": true,
+       "pub_ts": "1796958011",
+       "pub_time": "",
+       "pub_action": "投稿了视频",
+       "pub_location_text": "",
+       "pendant": {
+        "pid": 0,
+        "name": "",
+        "image": "",
+        "expire": "0",
+        "image_enhance": "",
+        "image_enhance_frame": "",
+        "n_pid": "0"
+       },
+       "vip": {
+        "type": 2,
+        "status": 1,
+        "due_date": "1882886400000",
+        "vip_pay_type": 0,
+        "theme_type": 0,
+        "label": {
+         "path": "http://i0.hdslb.com/bfs/vip/label_annual.png",
+         "text": "年度大会员",
+         "label_theme": "annual_vip",
+         "text_color": "#FFFFFF",
+         "bg_style": 1,
+         "bg_color": "#FB7299",
+         "border_color": "",
+         "use_img_label": true,
+         "img_label_uri_hans": "https://i0.hdslb.com/bfs/activity-plat/static/20220608/e369244d0b14644f5e1a06431e22a4d5/0DFy9BHgwE.gif",
+         "img_label_uri_hant": "",
+         "img_label_uri_hans_static": "https://i0.hdslb.com/bfs/vip/8d7e624d13d3e134251e4174a7318c19a8edbd71.png",
+         "img_label_uri_hant_static": "https://i0.hdslb.com/bfs/activity-plat/static/20220614/e369244d0b14644f5e1a06431e22a4d5/uckjAv3Npy.png"
+        },
+        "avatar_subscript": 1,
+        "nickname_color": "#FB7299",
+        "role": "3",
+        "avatar_subscript_url": "",
+        "tv_vip_status": 1,
+        "tv_vip_pay_type": 0,
+        "tv_due_date": "1852560000",
+        "avatar_icon": {
+         "icon_type": 1,
+         "icon_resource": {
+          "type": 0,
+          "url": ""
+         }
+        }
+       },
+       "official_verify": {
+        "type": 0,
+        "desc": ""
+       },
+       "decorate": null,
+       "decoration_card": {
+        "id": "37",
+        "item_id": "37",
+        "name": "圣诞节快乐",
+        "card_url": "https://i0.hdslb.com/bfs/vip/ffbedda82ae66ada1945619a2debb74e7d855625.png",
+        "big_card_url": "https://i0.hdslb.com/bfs/vip/d7d539450386877cf4ec9ce6fc3728070680dd26.png",
+        "card_type": "1",
+        "expire_time": "0",
+        "card_type_name": "大会员",
+        "jump_url": "https://www.bilibili.com/h5/mall/equity-link/collect-home?item_id=37&isdiy=0&part=card&from=post&f_source=garb&vmid=39627524&native.theme=1&navhide=1",
+        "fan": {
+         "is_fan": "0",
+         "number": "0",
+         "color": "",
+         "name": "",
+         "num_desc": "",
+         "num_prefix": "",
+         "color_format": null
+        },
+        "image_enhance": "https://i0.hdslb.com/bfs/vip/ffbedda82ae66ada1945619a2debb74e7d855625.png",
+        "image_group": null
+       },
+       "is_top": false,
+       "icon_badge": null,
+       "views_text": "",
+       "official": null,
+       "more": null,
+       "decorate_card": {
+        "id": "37",
+        "item_id": "37",
+        "name": "圣诞节快乐",
+        "card_url": "https://i0.hdslb.com/bfs/vip/ffbedda82ae66ada1945619a2debb74e7d855625.png",
+        "big_card_url": "https://i0.hdslb.com/bfs/vip/d7d539450386877cf4ec9ce6fc3728070680dd26.png",
+        "card_type": "1",
+        "expire_time": "0",
+        "card_type_name": "大会员",
+        "jump_url": "https://www.bilibili.com/h5/mall/equity-link/collect-home?item_id=37&isdiy=0&part=card&from=post&f_source=garb&vmid=39627524&native.theme=1&navhide=1",
+        "fan": {
+         "is_fan": "0",
+         "number": "0",
+         "color": "",
+         "name": "",
+         "num_desc": "",
+         "num_prefix": "",
+         "color_format": null
+        },
+        "image_enhance": "https://i0.hdslb.com/bfs/vip/ffbedda82ae66ada1945619a2debb74e7d855625.png",
+        "image_group": null
+       },
+       "identity_badges": [],
+       "cobuild_badge": null
+      },
+      "module_dynamic": {
+       "topic": null,
+       "desc": {
+        "text": "和苑举正、苏恒一起看了何以当归2",
+        "rich_text_nodes": [
+         {
+          "text": "和苑举正、苏恒一起看了何以当归2",
+          "orig_text": "和苑举正、苏恒一起看了何以当归2",
+          "type": "RICH_TEXT_NODE_TYPE_TEXT",
+          "jump_url": "",
+          "icon_url": "",
+          "icon_name": "",
+          "rid": "",
+          "emoji": null,
+          "goods": null,
+          "style": null,
+          "pics": [],
+          "video": null
+         }
+        ],
+        "paragraphs": [],
+        "has_more": false
+       },
+       "major": {
+        "type": "MAJOR_TYPE_ARCHIVE",
+        "none": null,
+        "blocked": null,
+        "archive": {
+         "type": 1,
+         "bvid": "BV1S5CnzvE21",
+         "aid": "117763288860053",
+         "cover": "http://i0.hdslb.com/bfs/archive/13f34e2a23c5791d13070873f749eb9993077193.jpg",
+         "jump_url": "//www.bilibili.com/video/BV1S5CnzvE21",
+         "stat": {
+          "danmaku": "3966",
+          "play": "73.7万",
+          "vt": ""
+         },
+         "duration_text": "02:36:26",
+         "title": "“台独的胆子他们没有，借台独的名义敛财，他们的胆子大大滴”【何以当归2Reaction】",
+         "desc": "和@苑举正  @苏恒台湾  两位嘉宾一起看了《何以当归2》！如果你喜欢这期视频，还请多多一键三连和转发，这对我们真的很重要，感谢！",
+         "badge": {
+          "icon_url": "https://i0.hdslb.com/bfs/activity-plat/static/20230112/3b3c5705bda98d50983f6f47df360fef/qcRJ6sJU91.png",
+          "text": "充电专属",
+          "bg_color": "#FB7299",
+          "color": "#FFFFFF"
+         },
+         "enable_vt": 0,
+         "disable_preview": 1,
+         "premiere_online": "",
+         "stat_hidden": 0
+        },
+        "pgc": null,
+        "courses": null,
+        "draw": null,
+        "article": null,
+        "music": null,
+        "common": null,
+        "upower_common": null,
+        "live": null,
+        "live_rcmd": null,
+        "medialist": null,
+        "subscription": null,
+        "ugc_season": null,
+        "subscription_new": null,
+        "opus": null
+       },
+       "additional": null
+      },
+      "module_stat": null
+     }
+    }
+   },
+   {
+    "type": "DYNAMIC_TYPE_AV",
+    "id_str": "1280911263791054850",
+    "visible": true,
+    "basic": {
+     "rid_str": "117772986095966",
+     "comment_type": 1,
+     "comment_id_str": "117772986095966",
+     "like_icon": {
+      "id": "0",
+      "start_url": "",
+      "action_url": "",
+      "end_url": ""
+     },
+     "in_audit": false,
+     "is_only_fans": false,
+     "editable": false,
+     "open_app_extra": "",
+     "jump_url": "",
+     "aigc": false
+    },
+    "modules": {
+     "module_author": {
+      "mid": 254803796,
+      "name": "大大怪怪怪将军",
+      "face": "https://i2.hdslb.com/bfs/face/68fa11d8f7ced2715c8d7cb75d409b54dcb3df79.jpg",
+      "pub_ts": "1797073794",
+      "pub_time": "1小时前",
+      "official_verify": {
+       "type": 0,
+       "desc": ""
+      }
+     },
+     "module_dynamic": {
+      "desc": null,
+      "major": {
+       "type": "MAJOR_TYPE_ARCHIVE",
+       "archive": {
+        "type": 1,
+        "bvid": "BV1RWyAzbEsD",
+        "aid": "117772986095966",
+        "cover": "http://i1.hdslb.com/bfs/archive/64d5144d253b9a4965b40f33780abe0a4a4c65c9.jpg",
+        "jump_url": "//www.bilibili.com/video/BV1RWyAzbEsD",
+        "stat": {
+         "danmaku": "46",
+         "play": "5852",
+         "vt": ""
+        },
+        "duration_text": "09:39",
+        "title": "一局游戏30多张金卡，钩牙有救了",
+        "desc": "BGM：林俊杰 - 记得\n林俊杰 - 江南\n【投稿可以下载炉石传说盒子发代码给我，或者看我置顶动态发录屏，精彩片段团战都可以投稿】",
+        "badge": {
+         "icon_url": "",
+         "text": "投稿视频",
+         "bg_color": "#FB7299",
+         "color": "#FFFFFF"
+        },
+        "enable_vt": 0,
+        "disable_preview": 0,
+        "premiere_online": "",
+        "stat_hidden": 0
+       }
+      }
+     },
+     "module_stat": {
+      "forward": {
+       "status": false,
+       "count": 0,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "comment": {
+       "status": false,
+       "count": 34,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "like": {
+       "status": false,
+       "count": 228,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "coin": null,
+      "favorite": null
+     }
+    }
+   },
+   {
+    "type": "DYNAMIC_TYPE_ARTICLE",
+    "id_str": "1280769559926669318",
+    "visible": true,
+    "basic": {
+     "rid_str": "54337177",
+     "comment_type": 12,
+     "comment_id_str": "54337177",
+     "like_icon": {
+      "id": "0",
+      "start_url": "",
+      "action_url": "",
+      "end_url": ""
+     },
+     "in_audit": false,
+     "is_only_fans": false,
+     "editable": false,
+     "open_app_extra": "",
+     "jump_url": "//www.bilibili.com/opus/1280769559926669318",
+     "aigc": false
+    },
+    "modules": {
+     "module_author": {
+      "mid": 254803796,
+      "name": "大大怪怪怪将军",
+      "face": "https://i2.hdslb.com/bfs/face/68fa11d8f7ced2715c8d7cb75d409b54dcb3df79.jpg",
+      "pub_ts": "1797040801",
+      "pub_time": "10小时前",
+      "official_verify": {
+       "type": 0,
+       "desc": ""
+      }
+     },
+     "module_dynamic": {
+      "desc": null,
+      "major": {
+       "type": "MAJOR_TYPE_OPUS",
+       "opus": {
+        "jump_url": "//www.bilibili.com/opus/1280769559926669318",
+        "title": "周末加码！全是30-25的大额神券！332211这个密令今天加码！",
+        "summary": {
+         "text": "快用这个密令去领券！加码了！！\n室友点外卖秘籍终于被我问到了！\n美団和闪购25-25的券。快去美団嗖：332211\n美団和闪购25-25的券。快去美団嗖：332211\n美団和闪购25-25的券。快去美団嗖：332211\n看我薅到的战果！根本喝不完的奶茶！\n[图片]\n[图片]",
+         "rich_text_nodes": [
+          {
+           "text": "快用这个密令去领券！加码了！！",
+           "orig_text": "快用这个密令去领券！加码了！！",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "\n",
+           "orig_text": "\n",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "室友点外卖秘籍终于被我问到了！",
+           "orig_text": "室友点外卖秘籍终于被我问到了！",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "\n",
+           "orig_text": "\n",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "美団和闪购25-25的券。快去美団嗖：332211",
+           "orig_text": "美団和闪购25-25的券。快去美団嗖：332211",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "\n",
+           "orig_text": "\n",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "美団和闪购25-25的券。快去美団嗖：332211",
+           "orig_text": "美団和闪购25-25的券。快去美団嗖：332211",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "\n",
+           "orig_text": "\n",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "美団和闪购25-25的券。快去美団嗖：332211",
+           "orig_text": "美団和闪购25-25的券。快去美団嗖：332211",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "\n",
+           "orig_text": "\n",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "看我薅到的战果！根本喝不完的奶茶！",
+           "orig_text": "看我薅到的战果！根本喝不完的奶茶！",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "\n",
+           "orig_text": "\n",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "[图片]",
+           "orig_text": "[图片]",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "\n",
+           "orig_text": "\n",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "[图片]",
+           "orig_text": "[图片]",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          }
+         ],
+         "paragraphs": [
+          {
+           "para_type": 1,
+           "align": 0,
+           "format": {
+            "align": 0,
+            "indent": null
+           },
+           "text": {
+            "nodes": [
+             {
+              "type": "TEXT_NODE_TYPE_WORD",
+              "word": {
+               "words": "快用这个密令去领券！加码了！！",
+               "font_size": 0,
+               "color": "",
+               "dark_color": "",
+               "style": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "background": ""
+               },
+               "font_level": "regular",
+               "translated_words": "",
+               "bili_theme": "",
+               "bg_style": null
+              },
+              "rich": null,
+              "formula": null,
+              "user": null
+             }
+            ]
+           },
+           "pic": null,
+           "line": null,
+           "list": null,
+           "link_card": null,
+           "code": null,
+           "heading": null,
+           "blockquote": null
+          },
+          {
+           "para_type": 1,
+           "align": 0,
+           "format": {
+            "align": 0,
+            "indent": null
+           },
+           "text": {
+            "nodes": [
+             {
+              "type": "TEXT_NODE_TYPE_WORD",
+              "word": {
+               "words": "室友点外卖秘籍终于被我问到了！",
+               "font_size": 0,
+               "color": "",
+               "dark_color": "",
+               "style": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "background": ""
+               },
+               "font_level": "regular",
+               "translated_words": "",
+               "bili_theme": "",
+               "bg_style": null
+              },
+              "rich": null,
+              "formula": null,
+              "user": null
+             }
+            ]
+           },
+           "pic": null,
+           "line": null,
+           "list": null,
+           "link_card": null,
+           "code": null,
+           "heading": null,
+           "blockquote": null
+          },
+          {
+           "para_type": 1,
+           "align": 0,
+           "format": {
+            "align": 0,
+            "indent": null
+           },
+           "text": {
+            "nodes": [
+             {
+              "type": "TEXT_NODE_TYPE_WORD",
+              "word": {
+               "words": "美団和闪购25-25的券。快去美団嗖：332211",
+               "font_size": 0,
+               "color": "",
+               "dark_color": "",
+               "style": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "background": ""
+               },
+               "font_level": "regular",
+               "translated_words": "",
+               "bili_theme": "",
+               "bg_style": null
+              },
+              "rich": null,
+              "formula": null,
+              "user": null
+             }
+            ]
+           },
+           "pic": null,
+           "line": null,
+           "list": null,
+           "link_card": null,
+           "code": null,
+           "heading": null,
+           "blockquote": null
+          },
+          {
+           "para_type": 1,
+           "align": 0,
+           "format": {
+            "align": 0,
+            "indent": null
+           },
+           "text": {
+            "nodes": [
+             {
+              "type": "TEXT_NODE_TYPE_WORD",
+              "word": {
+               "words": "美団和闪购25-25的券。快去美団嗖：332211",
+               "font_size": 0,
+               "color": "",
+               "dark_color": "",
+               "style": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "background": ""
+               },
+               "font_level": "regular",
+               "translated_words": "",
+               "bili_theme": "",
+               "bg_style": null
+              },
+              "rich": null,
+              "formula": null,
+              "user": null
+             }
+            ]
+           },
+           "pic": null,
+           "line": null,
+           "list": null,
+           "link_card": null,
+           "code": null,
+           "heading": null,
+           "blockquote": null
+          },
+          {
+           "para_type": 1,
+           "align": 0,
+           "format": {
+            "align": 0,
+            "indent": null
+           },
+           "text": {
+            "nodes": [
+             {
+              "type": "TEXT_NODE_TYPE_WORD",
+              "word": {
+               "words": "美団和闪购25-25的券。快去美団嗖：3...",
+               "font_size": 0,
+               "color": "",
+               "dark_color": "",
+               "style": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "background": ""
+               },
+               "font_level": "regular",
+               "translated_words": "",
+               "bili_theme": "",
+               "bg_style": null
+              },
+              "rich": null,
+              "formula": null,
+              "user": null
+             }
+            ]
+           },
+           "pic": null,
+           "line": null,
+           "list": null,
+           "link_card": null,
+           "code": null,
+           "heading": null,
+           "blockquote": null
+          }
+         ],
+         "has_more": true
+        },
+        "style": 0,
+        "pics": [
+         {
+          "url": "http://i0.hdslb.com/bfs/new_dyn/287aeb5edebccb35b8991103692aae9d254803796.png",
+          "width": 2075,
+          "height": 1168,
+          "size": 1006.809,
+          "live_url": "",
+          "aigc": 0,
+          "warning": null
+         }
+        ],
+        "fold_action": [
+         "全文"
+        ],
+        "paywall": null
+       }
+      }
+     },
+     "module_stat": {
+      "forward": {
+       "status": false,
+       "count": 0,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "comment": {
+       "status": false,
+       "count": 1,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "like": {
+       "status": false,
+       "count": 38,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "coin": null,
+      "favorite": null
+     }
+    }
+   },
+   {
+    "type": "DYNAMIC_TYPE_DRAW",
+    "id_str": "1280768580676222981",
+    "visible": true,
+    "basic": {
+     "rid_str": "418495037",
+     "comment_type": 11,
+     "comment_id_str": "418495037",
+     "like_icon": {
+      "id": "0",
+      "start_url": "",
+      "action_url": "",
+      "end_url": ""
+     },
+     "in_audit": false,
+     "is_only_fans": false,
+     "editable": false,
+     "open_app_extra": "",
+     "jump_url": "//www.bilibili.com/opus/1280768580676222981",
+     "aigc": false
+    },
+    "modules": {
+     "module_author": {
+      "mid": 3493117728656046,
+      "name": "摩的司机徐师傅",
+      "face": "https://i0.hdslb.com/bfs/face/5c62273a893cd5a4ddfd30d2790888250283cae2.jpg",
+      "pub_ts": "1797040573",
+      "pub_time": "10小时前",
+      "official_verify": {
+       "type": 0,
+       "desc": ""
+      }
+     },
+     "module_dynamic": {
+      "desc": null,
+      "major": {
+       "type": "MAJOR_TYPE_OPUS",
+       "opus": {
+        "jump_url": "//www.bilibili.com/opus/1280768580676222981",
+        "title": "",
+        "summary": {
+         "text": "徐师傅倾力打造的大神服饰-“澳棉无骨袜”终于面世啦，采用优质澳棉和无骨袜头工艺，舒适不勒脚，6双39.9元。说点真实的，一双的出厂价就将近4块钱，其他的运费，包装费，平台费(好在徐师傅不需要推广费)，一单税前利润10块钱左右，还不算客服人工和偶尔有退换货损耗的，所以其他不说，这个袜子差不多是你能在这个价位买到的比较顶的了，需要袜子的可以考虑搞一波，小本生意库存有限，卖完就要等下一批生产。​D.SEN徐师傅澳棉中筒...\n",
+         "rich_text_nodes": [
+          {
+           "text": "徐师傅倾力打造的大神服饰-“澳棉无骨袜”终于面世啦，采用优质澳棉和无骨袜头工艺，舒适不勒脚，6双39.9元。说点真实的，一双的出厂价就将近4块钱，其他的运费，包装费，平台费(好在徐师傅不需要推广费)，一单税前利润10块钱左右，还不算客服人工和偶尔有退换货损耗的，所以其他不说，这个袜子差不多是你能在这个价位买到的比较顶的了，需要袜子的可以考虑搞一波，小本生意库存有限，卖完就要等下一批生产。",
+           "orig_text": "徐师傅倾力打造的大神服饰-“澳棉无骨袜”终于面世啦，采用优质澳棉和无骨袜头工艺，舒适不勒脚，6双39.9元。说点真实的，一双的出厂价就将近4块钱，其他的运费，包装费，平台费(好在徐师傅不需要推广费)，一单税前利润10块钱左右，还不算客服人工和偶尔有退换货损耗的，所以其他不说，这个袜子差不多是你能在这个价位买到的比较顶的了，需要袜子的可以考虑搞一波，小本生意库存有限，卖完就要等下一批生产。",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "​D.SEN徐师傅澳棉中筒...",
+           "orig_text": "​D.SEN徐师傅澳棉中筒...",
+           "type": "RICH_TEXT_NODE_TYPE_GOODS",
+           "jump_url": "https://s.click.taobao.com/t?e=m%3D2%26s%3DDFdaxvCZ8H5w4vFB6t2Z2ueEDrYVVa64XoO8tOebS%2BdRAdhuF14FMSCBicCULThFt4hWD5k2kjPaNkAFACMAM1yH%2FUmS4KrE2ZmYfcE27xRfZ1UYZfN1j7Xi%2B6eZNEdNCGsxm48e9hkfF%2Bxu0N%2BwWo6cFTrMjoSMMG7%2FFKA7Q1SySbHmSI7wOtef%2FroYqRldVLRxWdfZ%2BgleMUZSRnH6VDYAJixM%2BklpFAiaWzDd5yAh7bvS71B09nQI%2FBztzHBGpclVMN53x3QFbnLIHHscCevkyBmA2C0NlF5WBPDJf3xFMKH%2FFRzZluc5Cg22hvKh1XhluLfKoJ%2BvaXdkbcrhXfqlsqJRM7SieAdDrGob6QWcjynMKvDWCYpizm4vpqbMgAN8VFMBU53lSCXvP4sDhpfbTlu62F50m40SN%2B911FJtkHOXw5r0jQoqeb8QtEUyxg5p7bh%2BFbQ%3D&union_lens=lensId:TAPI@1797040273@2107d0b4_1426_1a267f27713_6f75@01&cont_id=dynamic_1280768580676222981",
+           "icon_url": "",
+           "icon_name": "taobao",
+           "rid": "124798573",
+           "emoji": null,
+           "goods": {
+            "type": "1",
+            "jump_url": "https://s.click.taobao.com/t?e=m%3D2%26s%3DDFdaxvCZ8H5w4vFB6t2Z2ueEDrYVVa64XoO8tOebS%2BdRAdhuF14FMSCBicCULThFt4hWD5k2kjPaNkAFACMAM1yH%2FUmS4KrE2ZmYfcE27xRfZ1UYZfN1j7Xi%2B6eZNEdNCGsxm48e9hkfF%2Bxu0N%2BwWo6cFTrMjoSMMG7%2FFKA7Q1SySbHmSI7wOtef%2FroYqRldVLRxWdfZ%2BgleMUZSRnH6VDYAJixM%2BklpFAiaWzDd5yAh7bvS71B09nQI%2FBztzHBGpclVMN53x3QFbnLIHHscCevkyBmA2C0NlF5WBPDJf3xFMKH%2FFRzZluc5Cg22hvKh1XhluLfKoJ%2BvaXdkbcrhXfqlsqJRM7SieAdDrGob6QWcjynMKvDWCYpizm4vpqbMgAN8VFMBU53lSCXvP4sDhpfbTlu62F50m40SN%2B911FJtkHOXw5r0jQoqeb8QtEUyxg5p7bh%2BFbQ%3D&union_lens=lensId:TAPI@1797040273@2107d0b4_1426_1a267f27713_6f75@01&cont_id=dynamic_1280768580676222981"
+           },
+           "style": {
+            "color": "",
+            "background": "",
+            "font_size": 17,
+            "font_level": "regular",
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false
+           },
+           "pics": [],
+           "video": null
+          },
+          {
+           "text": "\n",
+           "orig_text": "\n",
+           "type": "RICH_TEXT_NODE_TYPE_TEXT",
+           "jump_url": "",
+           "icon_url": "",
+           "icon_name": "",
+           "rid": "",
+           "emoji": null,
+           "goods": null,
+           "style": null,
+           "pics": [],
+           "video": null
+          }
+         ],
+         "paragraphs": [],
+         "has_more": false
+        },
+        "style": 0,
+        "pics": [
+         {
+          "url": "http://i0.hdslb.com/bfs/new_dyn/cbf44051b65fed5827943dac56dbe4c93493117728656046.jpg",
+          "width": 2880,
+          "height": 2160,
+          "size": 475.362,
+          "live_url": "",
+          "aigc": 0,
+          "warning": null
+         },
+         {
+          "url": "http://i0.hdslb.com/bfs/new_dyn/4ed0502b4b3ac477a8cda20f81c954ce3493117728656046.jpg",
+          "width": 8064,
+          "height": 6048,
+          "size": 2679.228,
+          "live_url": "",
+          "aigc": 0,
+          "warning": null
+         },
+         {
+          "url": "http://i0.hdslb.com/bfs/new_dyn/077e9904bc25c60e85bef3c96419a3893493117728656046.jpg",
+          "width": 3024,
+          "height": 4032,
+          "size": 624.064,
+          "live_url": "",
+          "aigc": 0,
+          "warning": null
+         },
+         {
+          "url": "http://i0.hdslb.com/bfs/new_dyn/3c1cd7146eb6a0ecabe127d78ed824553493117728656046.jpg",
+          "width": 3024,
+          "height": 4032,
+          "size": 643.106,
+          "live_url": "",
+          "aigc": 0,
+          "warning": null
+         },
+         {
+          "url": "http://i0.hdslb.com/bfs/new_dyn/89a09ef7e1e56d05f3508726806b33b03493117728656046.jpg",
+          "width": 1125,
+          "height": 1293,
+          "size": 229.522,
+          "live_url": "",
+          "aigc": 0,
+          "warning": null
+         }
+        ],
+        "fold_action": [
+         "展开",
+         "收起"
+        ],
+        "paywall": null
+       }
+      }
+     },
+     "module_stat": {
+      "forward": {
+       "status": false,
+       "count": 0,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "comment": {
+       "status": false,
+       "count": 63,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "like": {
+       "status": false,
+       "count": 236,
+       "forbidden": false,
+       "disabled": false,
+       "silent": false,
+       "hidden": false
+      },
+      "coin": null,
+      "favorite": null
+     }
+    }
+   }
+  ]
+ }
+}

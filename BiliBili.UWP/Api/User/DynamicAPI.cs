@@ -71,6 +71,22 @@ namespace BiliBili.UWP.Api.User
         }
 
         /// <summary>
+        /// 关注动态流（web 聚合流）。旧 dynamic_svr/dynamic_history 已下线，翻页只能走这里。
+        /// </summary>
+        /// <param name="type">all=综合动态，video=视频动态</param>
+        /// <param name="offset">上一页响应的 data.offset，第一页留空</param>
+        public ApiModel AttentionFeed(string type = "all", string offset = "")
+        {
+            return new ApiModel()
+            {
+                method = HttpMethod.GET,
+                baseUrl = "https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/all",
+                parameter = BiliBili.UWP.Modules.PolymerDynamicFeed.BuildParameter(type, offset),
+                useWbi = true
+            };
+        }
+
+        /// <summary>
         /// 获取动态详情（新版polymer接口，需要Wbi签名）
         /// </summary>
         public ApiModel GetDetail(string id)

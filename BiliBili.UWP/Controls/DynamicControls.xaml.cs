@@ -75,6 +75,11 @@ namespace BiliBili.UWP.Controls
             btn_LoadMore.Visibility = Visibility.Collapsed;
         }
 
+        public void ShowLoadMoreButton()
+        {
+            btn_LoadMore.Visibility = Visibility.Visible;
+        }
+
         protected override Size MeasureOverride(Size availableSize)
         {
             if (availableSize.Width != 0)
