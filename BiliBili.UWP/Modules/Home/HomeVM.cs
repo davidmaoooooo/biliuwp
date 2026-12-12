@@ -108,8 +108,9 @@ namespace BiliBili.UWP.Modules.Home
             }
             catch (Exception ex)
             {
-                var result = HandleError(ex);
-                Utils.ShowMessageToast(result.message);
+                // 远端 TAB 只是首页的附加项：读不出来就退回内置的推荐/热门，
+                // 不再用 HandleError 弹「出现了一个错误」打断启动。
+                LogHelper.WriteLog("读取首页TAB异常", LogType.ERROR, ex);
             }
         }
     }
